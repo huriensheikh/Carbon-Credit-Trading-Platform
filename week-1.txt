@@ -1,63 +1,42 @@
-Name: Hurien Sheikh
-Group: G08
-Project Title: Carbon Credit Trading Platform
-WEEK 1: 15 December 2026 – 23 December 2026
+Week 1: Understood Verifier Module
 
-1. Objective
+Milestone: Project Selection & Problem Definition  
+Individual Module: Verifier
 
-To identify a real-world problem related to the Computer Engineering field, brainstorm possible project ideas and select a practical 
-project that can provide an effective solution.
+ 1. Objective
 
-2. Brainstorming of Project Ideas
+To understand the selected project, identify the existing problems in the carbon credit 
+trading process, and define the responsibilities and requirements of the Verifier module.
 
-The following project ideas were considered:
+ 2. Problem Definition
 
-1. Carbon Credit Trading Platform: A digital platform that connects carbon credit buyers and sellers and simplifies carbon credit trading.
-2. Maker Connect: A platform that connects makers, creators and customers to showcase products, share ideas and collaborate.
-3. E-Waste Management System: A system that helps manage electronic waste through proper collection, recycling and disposal.
+The carbon credit trading process requires a reliable verification mechanism to ensure that 
+carbon credits are genuine and supported by accurate information. Without proper verification, 
+inaccurate or misleading environmental claims may enter the trading system.
 
+The Verifier module aims to provide a systematic process through which authorized verifiers can
+ review project details, examine supporting documents, and approve or reject projects based on 
+ their validity.
 
-After considering their usefulness, feasibility and scope, the Carbon Credit Trading Platform was selected as the most suitable project.
+3. Work Performed
 
-3. Problem Definition
+- Studied the concept and working of the Carbon Credit Trading Platform.
+- Understood the problem of ensuring authenticity and reliability of carbon credits.
+- Identified the role of a Verifier in evaluating and validating carbon credit projects.
+- Studied how verifiers assess the information and supporting documents submitted by project developers.
+- Identified the need for a verification process to prevent false claims and ensure transparency 
+  in carbon credit transactions.
+- Explored the basic requirements and functionalities of the Verifier module.
 
-Carbon credit trading is a process that allows organizations to buy and sell carbon credits to compensate for their carbon emissions. 
-However, managing carbon credit transactions and connecting buyers with sellers can be complicated without a centralized platform. 
-There is a need for a digital platform that provides transparent, organized and accessible carbon credit trading.
+ 4. Individual Contribution
 
-4. Goals of the Project
+My individual responsibility is to work on the Verifier module. During this week,
+ I focused on understanding the verifier's role, identifying its responsibilities, 
+ and determining the basic functionalities required for verifying carbon credit projects.
 
--To provide a centralized platform for carbon credit trading.
--To connect carbon credit buyers and sellers.
--To provide information about available carbon credit projects.
--To maintain records of transactions.
--To improve transparency in carbon credit trading.
-
-5. Target Users
-
--Individuals and organizations interested in purchasing carbon credits.
--Companies and industries generating carbon emissions.
--Carbon credit project developers and sellers.
--Platform administrators.
-
-6. What the Project Will Do
-
-The platform will allow users to register, explore available carbon credit projects, buy and sell carbon credits, view transaction details 
-and manage their accounts. Administrators will manage users and platform activities.
-
-7. Project Limitations
-
--Requires a stable internet connection.
--Accuracy depends on the information provided by users and project developers.
--Actual carbon credit verification may require external certification.
--The initial version may have limited payment and verification integrations.
-
-8. Individual Contribution
-
-I contributed to identifying the real-world problem, exploring possible project ideas and understanding the importance of developing a 
-centralized platform for carbon credit trading.
-
-9. Outcome
-
-The Carbon Credit Trading Platform was selected as a practical project that addresses the challenges of carbon credit trading
-through a digital solution.
+ 5. Outcome
+ 
+- Gained an understanding of the selected project and its objectives.
+- Identified the major responsibilities of the Verifier.
+- Established the basic scope and requirements of the Verifier module.
+- Developed an initial understanding of the problem addressed by the project.
