@@ -1,0 +1,55 @@
+ Project Selection and Problem Definition
+
+1. Real-World Problem
+
+Nowadays, environmental pollution and climate change are increasing. Carbon credit trading is one way to support 
+environmental protection, but buyers and sellers may find it difficult to connect and trade carbon credits through
+ a common platform. Therefore, there is a need for an online platform that makes carbon credit trading easier and 
+ more accessible.
+
+2. Three Project Ideas
+
+1. Carbon Credit Trading Platform: A website that lets buyers and sellers meet and trade carbon credits.
+2. Maker Connect Platform: A platform that connects makers, creators and people to share their skills, ideas and products.
+3. E-Waste Management System: A platform that helps people collect, manage and recycle waste properly.
+
+After discussing all three ideas with our project guide, we chose the Carbon Credit Trading Platform. We chose this
+project because Carbon Credit Trading Platform supports protection and sustainability. Carbon Credit Trading Platform
+gives a platform where buyers and sellers can connect and trade carbon credits. We also found this idea practical and
+interesting for a Computer Engineering project.
+
+4. Problem Description
+
+Carbon credit trading is not easy for everyone. Buyers and sellers often have trouble finding projects and connecting 
+with each other. We need a platform where users can buy, sell and verify carbon credits easily. Carbon Credit Trading 
+Platform will make the trading process more organized and transparent.
+
+5. Goals of the Project
+
+1. To provide a platform for buying and selling carbon credits.
+2. To connect buyers and sellers in one place.
+3. To allow sellers to register and list their carbon credit projects.
+4. To help verifiers check project details and documents.
+5. To promote awareness and sustainability.
+
+6. Users of the Project
+
+1. Admin: Handles the platform, manages users and keeps track of overall activities.
+2. Buyers (Individuals, Companies and Industries): People or businesses who want to purchase carbon credits to reduce their environmental impact.
+3. Sellers (Farmers, Organizations and Project Developers): People or organizations who have carbon credit projects and want to sell their credits.
+4. Verifiers (Verification Agencies and Environmental Experts): People who check project details and documents to make sure the information is correct and reliable.
+
+7. Functions of the Project
+
+The Carbon Credit Trading Platform will give registration and login for users. Sellers can list their projects, 
+buyers can explore carbon credits, verifiers can review project documents and admins can manage users and platform 
+activities.
+
+8. Limitations of the Project
+
+
+1. The platform can be improved in the future by adding more features and services.
+2. An internet connection is required to access the platform.
+3. The availability of carbon credit projects will depend on registered sellers.
+4. The platform will focus mainly on trading activities and basic project verification management.
+5. The platform is designed with a simple and user-friendly interface so that different users can easily access it.
