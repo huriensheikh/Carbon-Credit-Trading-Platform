@@ -1,0 +1,32 @@
+Week 1: Understood Verifier Module
+
+Milestone: Project Selection & Problem Definition  
+Individual Module: Verifier
+
+ 1. Objective
+To understand the selected project, identify the existing problems in the carbon credit trading process,
+and define the responsibilities and requirements of the Verifier module.
+
+ 2. Problem Definition
+The carbon credit trading process requires a reliable verification mechanism to ensure that 
+carbon credits are genuine and supported by accurate information. Without proper verification, 
+inaccurate or misleading environmental claims may enter the trading system.
+
+The Verifier module aims to provide a systematic process through which authorized verifiers can review project details, examine supporting documents, and approve or reject projects based on their validity.
+
+3. Work Performed
+- Studied the concept and working of the Carbon Credit Trading Platform.
+- Understood the problem of ensuring authenticity and reliability of carbon credits.
+- Identified the role of a Verifier in evaluating and validating carbon credit projects.
+- Studied how verifiers assess the information and supporting documents submitted by project developers.
+- Identified the need for a verification process to prevent false claims and ensure transparency in carbon credit transactions.
+- Explored the basic requirements and functionalities of the Verifier module.
+
+ 4. Individual Contribution
+My individual responsibility is to work on the Verifier module. During this week, I focused on understanding the verifier's role, identifying its responsibilities, and determining the basic functionalities required for verifying carbon credit projects.
+
+ 5. Outcome
+- Gained an understanding of the selected project and its objectives.
+- Identified the major responsibilities of the Verifier.
+- Established the basic scope and requirements of the Verifier module.
+- Developed an initial understanding of the problem addressed by the project.
