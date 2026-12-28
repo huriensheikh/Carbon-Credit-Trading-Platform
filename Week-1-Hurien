@@ -1,0 +1,67 @@
+ Milestone 1: Project Selection & Problem Definition
+ 
+ 1) Identification of Real-World Problem
+
+- Industries and organizations produce carbon emissions during their daily operations, which contribute to environmental pollution and climate change.
+- Managing and keeping track of these emissions is not always easy for organizations.
+- The process of buying, selling and maintaining carbon credit records can also be complicated and time-consuming.
+- To make this process easier, we decided to develop a web-based platform where carbon credits can be managed and traded in an organized manner.
+
+ 2) Brainstorming of Project Ideas
+
+Before finalizing our project, we discussed a few ideas and considered their usefulness and practical applications.
+
+- Carbon Credit Trading Platform: A web-based platform that connects carbon credit buyers and sellers and makes the trading process easier.
+- Maker Connect: A platform where makers and creators can display their work, connect with customers and share ideas.
+- E-Waste Management System: A system that helps people manage electronic waste by providing information about its collection, recycling and proper disposal.
+
+Selected Project: Carbon Credit Trading Platform
+
+Reasons for Selection:
+
+- It focuses on an important environmental issue that needs attention.
+- It provides a way for organizations to manage and trade carbon credits through a single platform.
+- It can make the trading process more organized and transparent.
+- It has practical uses for industries, businesses and other organizations.
+- It is also a good opportunity to apply our knowledge of web development and database management.
+
+ 3) Problem Statement
+
+Carbon emissions from industries and organizations are increasing and contributing to environmental problems. Managing carbon credits and keeping track of related transactions can be difficult without a proper system. 
+To address this issue, we decided to develop a Carbon Credit Trading Platform that will help users manage, verify and trade carbon credits through a single web-based platform.
+
+ 4) Objectives / Goals of the Project
+
+- To create a simple and easy-to-use website for carbon credit trading.
+- To provide buyers and sellers with a platform to buy and sell carbon credits.
+- To keep proper records of carbon credits and their transactions.
+- To make the trading process more organized and transparent.
+- To encourage organizations to take steps towards reducing their carbon emissions.
+
+ 5) who will use your project, what it will do, and any limits it might have
+
+The proposed system is mainly designed for the following users:
+
+- Industries and Organizations: They can use the platform to manage their carbon credits and participate in trading.
+- Carbon Credit Sellers: They can list their available carbon credits for interested buyers.
+- Carbon Credit Buyers: They can view available credits and purchase them as per their requirements.
+- Administrators: They will manage user accounts, monitor platform activities and maintain the system.
+- Verifiers: They will check the submitted details and verify carbon credit information to maintain the accuracy and reliability of records.
+
+Main Functions of the Project:
+
+- User registration and login.
+- Management of buyer and seller accounts.
+- Listing and management of available carbon credits.
+- Buying and selling of carbon credits.
+- Maintaining transaction history.
+- Verification and administration of carbon credit records.
+
+Limits it might have:
+
+-The initial version of the platform will focus on basic carbon credit buying, selling and management. More advanced trading features can be added in future versions.
+-Integration with real-time carbon emission monitoring systems is not included in the current scope but can be considered for future development.
+-Online payment gateway integration can be introduced in later stages to make transactions more convenient.
+-The platform will initially support basic verification of carbon credit details. Advanced verification methods and integration with authorized agencies can be explored further.
+-Features such as detailed reports, data analytics and carbon emission tracking can be added in future updates to improve the overall functionality of the system.
+-The platform can be expanded to support more users, organizations and additional features as per future requirements.
