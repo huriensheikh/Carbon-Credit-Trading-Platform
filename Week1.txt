@@ -1,0 +1,57 @@
+INDIVIDUAL REPORT – PROJECT SELECTION & PROBLEM DEFINITION
+
+Name: Gauri Ajay Bonde 
+Project Title: Carbon Credit Trading Platform  
+Duration: 15 December 2026 – 23 December 2026  
+
+1. Objective
+
+To identify a real-world problem related to the Computer Engineering field, brainstorm possible project ideas and select a practical project that can provide an effective solution.
+
+2. Brainstorming of Project Ideas
+
+The following three project ideas were considered:
+
+1. Carbon Credit Trading Platform: A digital platform that connects carbon credit buyers and sellers and simplifies carbon credit trading.
+2. Maker Connect: A platform that connects makers, creators and customers to showcase products, share ideas and collaborate.
+3. E-Waste Management System: A system that helps manage electronic waste through proper collection, recycling and disposal.
+
+After considering their usefulness, real-world applications, technical feasibility and development scope, the Carbon Credit Trading Platform was selected as the most suitable project.
+
+3. Problem Definition
+
+Carbon credit trading is a process that allows organizations to buy and sell carbon credits to compensate for their carbon emissions. However, managing carbon credit transactions and connecting buyers with sellers can be complicated without a centralized platform. There is a need for a digital platform that provides transparent, organized and accessible carbon credit trading.
+
+4. Goals of the Project
+
+- To provide a centralized platform for carbon credit trading.
+- To connect carbon credit buyers and sellers.
+- To provide information about available carbon credit projects.
+- To maintain records of transactions.
+- To improve transparency in carbon credit trading.
+
+5. Target Users
+
+- Individuals and organizations interested in purchasing carbon credits.
+- Companies and industries generating carbon emissions.
+- Carbon credit project developers and sellers.
+- Platform administrators.
+
+6. What the Project Will Do
+
+The platform will allow users to register, explore available carbon credit projects, buy and sell carbon credits, view transaction details and manage their accounts. Administrators will manage users and platform activities.
+
+7. Project Limitations
+
+- Requires a stable internet connection.
+- Accuracy depends on the information provided by users and project developers.
+- Actual carbon credit verification may require external certification.
+- The initial version may have limited payment and verification integrations.
+
+8. Expected Outcome
+
+The Carbon Credit Trading Platform will provide a centralized digital environment for carbon credit trading. It will help buyers and sellers access project information, manage transactions and maintain organized records.
+
+9. Conclusion
+
+After brainstorming and evaluating three different project ideas, the Carbon Credit Trading Platform was selected as the most suitable project. The problem definition, objectives, target users, functionalities and limitations were identified. This activity provided a foundation for the upcoming project planning and development phases.
