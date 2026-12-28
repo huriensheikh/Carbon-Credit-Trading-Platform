@@ -1,42 +1,65 @@
-Week 1: Understood Verifier Module
-
-Milestone: Project Selection & Problem Definition  
-Individual Module: Verifier
-
- 1. Objective
-
-To understand the selected project, identify the existing problems in the carbon credit 
-trading process, and define the responsibilities and requirements of the Verifier module.
-
- 2. Problem Definition
-
-The carbon credit trading process requires a reliable verification mechanism to ensure that 
-carbon credits are genuine and supported by accurate information. Without proper verification, 
-inaccurate or misleading environmental claims may enter the trading system.
-
-The Verifier module aims to provide a systematic process through which authorized verifiers can
- review project details, examine supporting documents, and approve or reject projects based on 
- their validity.
-
-3. Work Performed
-
-- Studied the concept and working of the Carbon Credit Trading Platform.
-- Understood the problem of ensuring authenticity and reliability of carbon credits.
-- Identified the role of a Verifier in evaluating and validating carbon credit projects.
-- Studied how verifiers assess the information and supporting documents submitted by project developers.
-- Identified the need for a verification process to prevent false claims and ensure transparency 
-  in carbon credit transactions.
-- Explored the basic requirements and functionalities of the Verifier module.
-
- 4. Individual Contribution
-
-My individual responsibility is to work on the Verifier module. During this week,
- I focused on understanding the verifier's role, identifying its responsibilities, 
- and determining the basic functionalities required for verifying carbon credit projects.
-
- 5. Outcome
+Milestone 1: Project Selection & Problem Definition
  
-- Gained an understanding of the selected project and its objectives.
-- Identified the major responsibilities of the Verifier.
-- Established the basic scope and requirements of the Verifier module.
-- Developed an initial understanding of the problem addressed by the project.
+ 1. Identification of Real-World Problem
+
+Industries and businesses release carbon emissions through various activities such as manufacturing, transportation
+ and energy consumption. These emissions affect the environment and contribute to climate change and global warming. 
+Carbon Credits Trading helps to manage these emissions. Thus, Developing an online Carbon Credits Trading Platform 
+makes the process management efficient, easy and accessible to everyone.
+
+ 2. Three Project Ideas
+
+Initially, We presented 3 ideas to the project guide and discussed their properties and applications.
+
+i. Carbon Credit Trading Platform: A web-based platform that connects people and organizations who want to buy or sell carbon credits.
+ii. Maker Connect: A platform which connects interested customers and creators or sellers, who can display their work and sell them.
+iii. E-Waste Management System: A web-based platform that helps to connect people with recycling center which helps reduce e-waste and helps to manage e-waste.
+
+Selected Project: Carbon Credit Trading Platform
+
+After a thorough discussion with our guide, we selected the Carbon Credit Trading Platform. This topic is related to an important
+topic like environmental protection. It provides a platform to connect buyers and seller of carbon credits. It also makes buying and selling of 
+carbon credits easy, manageable and organized. by developing this project we can understand it's real world working & application.
+We can work on Frontend Development as well as database management in this project.
+
+Thus, Carbon Credits Trading Platform was selected as our final project.
+
+3. Problem Statement
+
+Carbon Emissions form Industries are responsible for the arising of environmental problems. Managing Carbon Credits and keeping track of 
+transactions can be difficult without a proper system. Thus, to solve this problem, we have decided to create a Carbon Credits Trading Platform.
+This Platform will help users to manage, verify and trade carbon credits efficiently and easily.
+
+4. Objectives of the Project
+
+i. To connect buyers and sellers in one place.
+ii. To provide a web-based platform for carbon credits Trading.
+iii. To keep records of Carbon Credits sold and purchased.
+iv. To make the trading process accessible, easy to understand, manageable and transparent. 
+v. To provide a facility for verifying carbon credit project details.
+vi. To encourage people to participate in carbon credits trading.
+
+5. who will use your project, what it will do, and any limits it might have
+
+Carbon Credits Trading Platform can be used by the following individuals:
+
+i. Administrators : They will manage user accounts, monitor platform activities and maintain the system.
+ii. Carbon Credit Sellers: They can list their available carbon credits for interested buyers.
+iii. Carbon Credit Buyers: They can view available credits and purchase them as per their requirements.
+iv. Verifiers: They will check the submitted details and verify carbon credit information to maintain the accuracy and reliability of records.
+
+Main Functions of the Project:
+
+i. User registration and login.
+ii. Management of buyer and seller accounts.
+iii. Listing and management of available carbon credits.
+iv. Buying and selling of carbon credits.
+v. Maintaining transaction history.
+vi. Verification and administration of carbon credit records.
+
+Limitations it might have:
+
+i. The platform will provide basic carbon credit trading facilities, while advanced features can be added in future versions.
+ii. Users need an active internet connection to access the website.
+iii. The availability of carbon credits will depend on the sellers and projects registered on the platform.
+iv. The first version of the project does not include verification, real-time emission tracking or online payment facilities.
