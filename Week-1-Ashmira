@@ -1,0 +1,71 @@
+Milestone 1: Project Selection & Problem Definition
+
+1. Identification of Real-World Problem
+
+Nowadays, pollution and climate change are becoming major problems because of the increase in harmful gases released into the environment. Many organizations are trying to reduce their carbon emissions and take part in activities that help protect the environment. Carbon credits are one way to encourage these activities. However, buyers and sellers may find it difficult to connect with each other and manage carbon credit information. Keeping records of projects and transactions can also become confusing. To make these activities easier, we decided to develop a web-based Carbon Credit Trading Platform.
+
+2. Brainstorming of Project Ideas
+
+Idea 1: Online Shopping Website
+
+- A website where users can buy and sell different products.
+- It helps customers find products easily and place orders online.
+
+Idea 2: Student Management System
+
+- A system to manage student details, attendance, marks, and other academic records.
+- It helps colleges maintain student information in one place.
+
+Idea 3: Carbon Credit Trading Platform
+
+- A platform where sellers can register and submit their carbon credit projects.
+- Buyers can explore available credits and purchase them through the platform.
+
+Selected Project: Carbon Credit Trading Platform
+
+We selected this project because it is related to environmental protection and is also useful in today's world. It will help buyers and sellers connect and manage carbon credit-related activities through one website.
+
+3. Problem Statement
+
+Carbon emissions are increasing, and there is a need to support activities that help reduce their impact on the environment. However, buyers and sellers may face problems while finding suitable carbon credit projects and managing their information. It can also be difficult to keep track of project details, credit availability, and transactions. Our project aims to solve these problems by developing a Carbon Credit Trading Platform where users can register, submit projects, manage carbon credits, and take part in buying and selling activities in an organized way.
+
+4. Objectives / Goals
+
+- To develop a simple and user-friendly Carbon Credit Trading Platform.
+- To provide a common platform for buyers and sellers.
+- To allow sellers to register and submit their project details.
+- To provide a facility for uploading and reviewing required documents.
+- To allow sellers to list their available carbon credits.
+- To help buyers view and purchase available credits.
+- To maintain project, order, and transaction details.
+- To make carbon credit trading easier and more organized.
+
+5. Users, Main Functions and Limitations
+
+Users
+
+- Admin: Manages users, checks seller details, and handles platform activities.
+- Seller: Registers, submits projects, uploads documents, and lists available credits.
+- Buyer: Views available carbon credits and places orders.
+- Verifier: Reviews project details and supporting documents.
+
+Main Functions
+
+- User registration and login.
+- Seller and buyer account management.
+- Seller verification and project submission.
+- Document upload and project review.
+- Carbon credit listing and management.
+- Buying and selling of carbon credits.
+- Order and transaction management.
+- Notifications and status updates.
+
+Limitations / Future Scope
+
+- In the future, the platform can provide regular reports to users about their projects and transactions.
+- New users can receive proper guidance and updates after registration.
+- Real-time carbon emission monitoring can be added in later versions.
+- Online payment facilities can be integrated in the future.
+- More verification agencies and carbon credit registries can be connected.
+- Graphs and reports can be added to help users understand their activities easily.
+- The platform can be improved to support more users and organizations.
